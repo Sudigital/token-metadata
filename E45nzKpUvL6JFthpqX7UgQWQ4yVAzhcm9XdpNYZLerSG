@@ -1,7 +1,7 @@
 {
-  "name": "Super Digital",
-  "symbol": "SUDIGITAL",
-  "description": "Super Digital ecosystem token for gaming, social, and blockchain interactions. Used for mission rewards, governance, and platform utilities.",
+  "name": "Sudigital",
+  "symbol": "SUDI",
+  "description": "SUDI is the utility token of the Sudigital ecosystem. It is earned through missions and airdrops, and is accepted for subscriptions and AI credits, mission entry, and identity NFT minting. It connects Sudigital (missions, NFTs, XP), Neptu (Balinese astrology and AI oracle), and The Pasar (prediction markets). Issued on Solana (SPL) and Base (ERC-20).",
   "image": "https://raw.githubusercontent.com/Sudigital/token-metadata/main/sudigital-logo.png",
   "external_url": "https://sudigital.com",
   "attributes": [
@@ -11,7 +11,7 @@
     },
     {
       "trait_type": "Ecosystem",
-      "value": "Super Digital"
+      "value": "Sudigital"
     },
     {
       "trait_type": "Network",
