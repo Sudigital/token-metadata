@@ -7,7 +7,19 @@
   "attributes": [
     {
       "trait_type": "Token Standard",
-      "value": "SPL"
+      "value": "Fungible"
+    },
+    {
+      "trait_type": "Token Program",
+      "value": "SPL Token"
+    },
+    {
+      "trait_type": "Chain",
+      "value": "Solana"
+    },
+    {
+      "trait_type": "Network",
+      "value": "mainnet-beta"
     },
     {
       "trait_type": "Decimals",
@@ -18,8 +30,12 @@
       "value": "1,000,000,000"
     },
     {
-      "trait_type": "Chain",
-      "value": "Solana"
+      "trait_type": "Token Type",
+      "value": "Utility Token"
+    },
+    {
+      "trait_type": "Ecosystem",
+      "value": "Sudigital"
     }
   ],
   "properties": {
