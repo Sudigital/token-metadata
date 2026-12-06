@@ -19,7 +19,7 @@
     },
     {
       "trait_type": "Network",
-      "value": "mainnet-beta"
+      "value": "mainnet"
     },
     {
       "trait_type": "Decimals",
