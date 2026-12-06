@@ -2,39 +2,5 @@
   "name": "Sudigital",
   "symbol": "SUDI",
   "description": "SUDI is the utility token of the Sudigital ecosystem. It is earned through missions and airdrops, and is accepted for subscriptions and AI credits, mission entry, and identity NFT minting. It connects Sudigital (missions, NFTs, XP), Neptu (Balinese astrology and AI oracle), and The Pasar (prediction markets). Issued on Solana (SPL) and Base (ERC-20).",
-  "image": "https://active-moccasin-ptarmigan.myfilebase.com/ipfs/QmVhED2FKNdLR4UKrTn2KmebmQ7ReNMf4eYWVbYyntWnRd",
-  "external_url": "https://sudigital.com",
-  "attributes": [
-    {
-      "trait_type": "Token Standard",
-      "value": "SPL"
-    },
-    {
-      "trait_type": "Decimals",
-      "value": "6"
-    },
-    {
-      "trait_type": "Total Supply",
-      "value": "1,000,000,000"
-    },
-    {
-      "trait_type": "Chain",
-      "value": "Solana"
-    }
-  ],
-  "properties": {
-    "category": "currency",
-    "creators": [
-      {
-        "address": "6xWB9KGjXfMFS7DPGojgXFSuBgLzXnFahtuAbUJLbNMC",
-        "share": 100
-      }
-    ],
-    "files": [
-      {
-        "uri": "https://active-moccasin-ptarmigan.myfilebase.com/ipfs/QmVhED2FKNdLR4UKrTn2KmebmQ7ReNMf4eYWVbYyntWnRd",
-        "type": "image/png"
-      }
-    ]
-  }
+  "image": "https://active-moccasin-ptarmigan.myfilebase.com/ipfs/QmVhED2FKNdLR4UKrTn2KmebmQ7ReNMf4eYWVbYyntWnRd"
 }
