@@ -6,24 +6,36 @@
   "external_url": "https://sudigital.com",
   "attributes": [
     {
-      "trait_type": "Token Type",
-      "value": "Utility Token"
+      "trait_type": "Token Standard",
+      "value": "Fungible"
     },
     {
-      "trait_type": "Ecosystem",
-      "value": "Sudigital"
+      "trait_type": "Token Program",
+      "value": "SPL Token"
+    },
+    {
+      "trait_type": "Chain",
+      "value": "Solana"
     },
     {
       "trait_type": "Network",
       "value": "devnet"
     },
     {
+      "trait_type": "Decimals",
+      "value": "6"
+    },
+    {
       "trait_type": "Total Supply",
       "value": "1,000,000,000"
     },
     {
-      "trait_type": "Decimals",
-      "value": "6"
+      "trait_type": "Token Type",
+      "value": "Utility Token"
+    },
+    {
+      "trait_type": "Ecosystem",
+      "value": "Sudigital"
     }
   ],
   "properties": {
